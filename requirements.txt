@@ -1,0 +1,11 @@
+altair==6.4.0
+fiftyone==1.22.1
+fiftyone-brain==0.25.0
+fiftyone_db==1.4.1
+huggingface_hub==2.8.0
+joblib==1.6.0
+numpy==2.5.5
+opencv-python-headless==4.14.0.94
+pandas==3.1.2
+scikit-learn==1.10.0
+streamlit==1.68.0

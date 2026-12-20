@@ -1,0 +1,9 @@
+features.npz
+demo_images/
+data/
+crops/
+errors/
+worst_*.jpg
+__pycache__/
+.DS_Store
+!docs/worst_1658.jpg
